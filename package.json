@@ -17,6 +17,11 @@
     "electron:package:dir": "electron-builder --dir"
   },
   "dependencies": {
+    "react": "^16.0.0",
+    "react-dom": "^16.0.0",
+    "react-redux": "5.0.7",
+    "redux": "3.7.2",
+    "scratch-blocks": "github:TurboWarp/scratch-blocks#develop-builds",
     "semver": "^7.7.3"
   },
   "devDependencies": {
@@ -39,6 +44,7 @@
     "postcss-loader": "^4.2.0",
     "postcss-simple-vars": "^6.0.3",
     "scratch-gui": "file:../scratch-gui",
+    "spdx-expression-parse": "5.0.0",
     "style-loader": "^0.23.0",
     "url-loader": "^4.1.1",
     "webpack": "4.47.0",

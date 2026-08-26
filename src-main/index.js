@@ -90,6 +90,10 @@ app.on('session-created', (session) => {
     });
   });
 
+  session.setDevicePermissionHandler(details => {
+    return details.deviceType === 'serial';
+  });
+
   session.webRequest.onBeforeRequest((details, callback) => {
     const url = details.url.toLowerCase();
     // Always allow devtools
